@@ -1,18 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="520" height="156" viewBox="0 0 520 156" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="184" viewBox="0 0 520 184" role="img" aria-labelledby="title desc">
 <title id="title">Most Used Languages</title>
-<desc id="desc">Python: 80.21%, HTML: 17.43%, JavaScript: 2.36%</desc>
-<rect x="0.5" y="0.5" width="519" height="155" rx="8" fill="#ffffff" stroke="#d8dee4"/>
+<desc id="desc">Python: 81.75%, HTML: 15.36%, JavaScript: 2.08%, Shell: 0.80%, Procfile: 0.01%</desc>
+<rect x="0.5" y="0.5" width="519" height="183" rx="8" fill="#ffffff" stroke="#d8dee4"/>
 <text x="24" y="33" fill="#2f80ed" font-family="Arial,sans-serif" font-size="19" font-weight="700">Most Used Languages</text>
 <defs><clipPath id="bar"><rect x="24" y="54" width="472" height="10" rx="5"/></clipPath></defs>
 <g clip-path="url(#bar)">
-<rect x="24.000" y="54" width="378.573" height="10" fill="#3572A5"/>
-<rect x="402.573" y="54" width="82.270" height="10" fill="#e34c26"/>
-<rect x="484.843" y="54" width="11.157" height="10" fill="#f1e05a"/>
+<rect x="24.000" y="54" width="385.871" height="10" fill="#3572A5"/>
+<rect x="409.871" y="54" width="72.509" height="10" fill="#e34c26"/>
+<rect x="482.380" y="54" width="9.833" height="10" fill="#f1e05a"/>
+<rect x="492.213" y="54" width="3.753" height="10" fill="#89e051"/>
+<rect x="495.966" y="54" width="0.034" height="10" fill="#3B2F63"/>
 </g>
 <circle cx="30" cy="89" r="5" fill="#3572A5"/>
-<text x="43" y="93" fill="#24292f" font-family="Arial,sans-serif" font-size="13">Python <tspan fill="#57606a">80.21%</tspan></text>
+<text x="43" y="93" fill="#24292f" font-family="Arial,sans-serif" font-size="13">Python <tspan fill="#57606a">81.75%</tspan></text>
 <circle cx="270" cy="89" r="5" fill="#e34c26"/>
-<text x="283" y="93" fill="#24292f" font-family="Arial,sans-serif" font-size="13">HTML <tspan fill="#57606a">17.43%</tspan></text>
+<text x="283" y="93" fill="#24292f" font-family="Arial,sans-serif" font-size="13">HTML <tspan fill="#57606a">15.36%</tspan></text>
 <circle cx="30" cy="117" r="5" fill="#f1e05a"/>
-<text x="43" y="121" fill="#24292f" font-family="Arial,sans-serif" font-size="13">JavaScript <tspan fill="#57606a">2.36%</tspan></text>
+<text x="43" y="121" fill="#24292f" font-family="Arial,sans-serif" font-size="13">JavaScript <tspan fill="#57606a">2.08%</tspan></text>
+<circle cx="270" cy="117" r="5" fill="#89e051"/>
+<text x="283" y="121" fill="#24292f" font-family="Arial,sans-serif" font-size="13">Shell <tspan fill="#57606a">0.80%</tspan></text>
+<circle cx="30" cy="145" r="5" fill="#3B2F63"/>
+<text x="43" y="149" fill="#24292f" font-family="Arial,sans-serif" font-size="13">Procfile <tspan fill="#57606a">0.01%</tspan></text>
 </svg>
