@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="156" viewBox="0 0 520 156" role="img" aria-labelledby="title desc">
+<title id="title">Most Used Languages</title>
+<desc id="desc">Python: 80.21%, HTML: 17.43%, JavaScript: 2.36%</desc>
+<rect x="0.5" y="0.5" width="519" height="155" rx="8" fill="#ffffff" stroke="#d8dee4"/>
+<text x="24" y="33" fill="#2f80ed" font-family="Arial,sans-serif" font-size="19" font-weight="700">Most Used Languages</text>
+<defs><clipPath id="bar"><rect x="24" y="54" width="472" height="10" rx="5"/></clipPath></defs>
+<g clip-path="url(#bar)">
+<rect x="24.000" y="54" width="378.573" height="10" fill="#3572A5"/>
+<rect x="402.573" y="54" width="82.270" height="10" fill="#e34c26"/>
+<rect x="484.843" y="54" width="11.157" height="10" fill="#f1e05a"/>
+</g>
+<circle cx="30" cy="89" r="5" fill="#3572A5"/>
+<text x="43" y="93" fill="#24292f" font-family="Arial,sans-serif" font-size="13">Python <tspan fill="#57606a">80.21%</tspan></text>
+<circle cx="270" cy="89" r="5" fill="#e34c26"/>
+<text x="283" y="93" fill="#24292f" font-family="Arial,sans-serif" font-size="13">HTML <tspan fill="#57606a">17.43%</tspan></text>
+<circle cx="30" cy="117" r="5" fill="#f1e05a"/>
+<text x="43" y="121" fill="#24292f" font-family="Arial,sans-serif" font-size="13">JavaScript <tspan fill="#57606a">2.36%</tspan></text>
+</svg>
