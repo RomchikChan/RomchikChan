@@ -9,7 +9,7 @@ import subprocess
 
 ROOT = Path(__file__).resolve().parents[1]
 OWNER = "RomchikChan"
-ASSETS = ["assets/languages-light.svg", "assets/languages-dark.svg"]
+ASSETS = ["assets/languages-light-compact.svg", "assets/languages-dark-compact.svg"]
 GH = shutil.which("gh") or r"C:\Program Files\GitHub CLI\gh.exe"
 
 
@@ -65,9 +65,7 @@ def mathematical_monospace(character):
 
 
 def svg(rows, dark):
-    # Preserve the approved label spacing for subsequent automatic refreshes.
-    rows = [(name if index == 0 or name.startswith(" ") else " " + name, percentage, color)
-            for index, (name, percentage, color) in enumerate(rows)]
+    rows = [(name.strip(), percentage, color) for name, percentage, color in rows]
     bg, fg, muted, accent = (("#0d1117", "#c9d1d9", "#6e7681", "#7ee787") if dark
                             else ("#ffffff", "#24292f", "#6e7781", "#116329"))
     inner_width = 50
