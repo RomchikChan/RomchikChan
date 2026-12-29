@@ -4,7 +4,6 @@ import html
 import json
 import logging
 from pathlib import Path
-import re
 import shutil
 import subprocess
 
@@ -56,28 +55,37 @@ def languages():
 
 
 def svg(rows, dark):
-    bg, fg, muted, border = (("#111111", "#e8e8e8", "#ababab", "#363636") if dark
-                              else ("#ffffff", "#24292f", "#57606a", "#d8dee4"))
-    height = 100 + ((len(rows) + 1) // 2) * 28
+    bg, fg, muted, accent = (("#0d1117", "#c9d1d9", "#6e7681", "#7ee787") if dark
+                              else ("#ffffff", "#24292f", "#6e7781", "#116329"))
+    inner_width = 58
+    name_width = min(18, max(12, max((len(name) for name, _, _ in rows), default=12)))
+    bar_width = inner_width - name_width - 13
+
+    def framed(text=""):
+        return "|" + text[:inner_width].ljust(inner_width) + "|"
+
+    border = "+" + "-" * inner_width + "+"
+    lines = [(border, muted), (framed(" MOST USED LANGUAGES"), accent),
+             (framed(" PUBLIC + PRIVATE PROJECTS"), muted), (framed(), muted)]
+    for name, percentage, _ in rows:
+        label = name if len(name) <= name_width else name[:name_width - 1] + "~"
+        filled = min(bar_width, max(1 if percentage > 0 else 0, round(percentage * bar_width / 100)))
+        bar = "#" * filled + "." * (bar_width - filled)
+        lines.append((framed(f" {label:<{name_width}} [{bar}] {percentage:6.2f}% "), fg))
+    lines.extend([(framed(), muted), (border, muted)])
+    height = 40 + (len(lines) - 1) * 22
     parts = [f'<svg xmlns="http://www.w3.org/2000/svg" width="520" height="{height}" viewBox="0 0 520 {height}" role="img" aria-labelledby="title desc">',
              '<title id="title">Most Used Languages</title>',
              '<desc id="desc">' + html.escape(", ".join(f"{n}: {p:.2f}%" for n, p, _ in rows)) + '</desc>',
-             f'<rect x="0.5" y="0.5" width="519" height="{height-1}" rx="8" fill="{bg}" stroke="{border}"/>',
-             '<text x="24" y="33" fill="#2f80ed" font-family="Arial,sans-serif" font-size="19" font-weight="700">Most Used Languages</text>',
-             '<defs><clipPath id="bar"><rect x="24" y="54" width="472" height="10" rx="5"/></clipPath></defs>',
-             '<g clip-path="url(#bar)">']
-    x = 24.0
-    for name, percentage, color in rows:
-        color = color if re.fullmatch(r"#[0-9a-fA-F]{6}", color) else "#999999"
-        width = percentage * 4.72
-        parts.append(f'<rect x="{x:.3f}" y="54" width="{width:.3f}" height="10" fill="{color}"/>')
-        x += width
+             f'<rect width="520" height="{height}" fill="{bg}"/>',
+             '<g font-family="Courier New,Courier,monospace" font-size="13">']
+    for index, (line, color) in enumerate(lines):
+        parts.append(f'<g fill="{color}" aria-hidden="true">')
+        for column, character in enumerate(line):
+            if character != " ":
+                parts.append(f'<text x="{26 + column * 7.8:.1f}" y="{27 + index * 22}">{html.escape(character)}</text>')
+        parts.append('</g>')
     parts.append('</g>')
-    for i, (name, percentage, color) in enumerate(rows):
-        x, y = 30 + (i % 2) * 240, 93 + (i // 2) * 28
-        color = color if re.fullmatch(r"#[0-9a-fA-F]{6}", color) else "#999999"
-        parts += [f'<circle cx="{x}" cy="{y-4}" r="5" fill="{color}"/>',
-                  f'<text x="{x+13}" y="{y}" fill="{fg}" font-family="Arial,sans-serif" font-size="13">{html.escape(name)} <tspan fill="{muted}">{percentage:.2f}%</tspan></text>']
     return "\n".join(parts + ['</svg>', ''])
 
 
