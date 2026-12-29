@@ -110,6 +110,8 @@ def svg(rows, dark):
             parts.append(f'<rect x="{left:.2f}" y="{top}" width="{bar_width * cell_width:.2f}" height="12" fill="url(#{pattern_id})"/>')
             parts.append(f'<rect x="{left:.2f}" y="{top}" width="{filled_cells * cell_width:.2f}" height="12" fill="{filled_color}"/>')
         for column, character in enumerate(line):
+            if index in (0, len(lines) - 1) or character == "|":
+                continue
             if is_bar_row and bar_start <= column < bar_end:
                 continue
             if character != " ":

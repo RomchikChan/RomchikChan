@@ -6,61 +6,8 @@
 <style>.math{font-family:"Cambria Math","STIX Two Math","Noto Sans Math","Segoe UI Symbol",monospace}</style>
 <g font-family="Courier New,Courier,monospace" font-size="16" text-anchor="middle">
 <g fill="#6e7781" aria-hidden="true">
-<text x="26.25" y="31">+</text>
-<text x="38.75" y="31">-</text>
-<text x="51.25" y="31">-</text>
-<text x="63.75" y="31">-</text>
-<text x="76.25" y="31">-</text>
-<text x="88.75" y="31">-</text>
-<text x="101.25" y="31">-</text>
-<text x="113.75" y="31">-</text>
-<text x="126.25" y="31">-</text>
-<text x="138.75" y="31">-</text>
-<text x="151.25" y="31">-</text>
-<text x="163.75" y="31">-</text>
-<text x="176.25" y="31">-</text>
-<text x="188.75" y="31">-</text>
-<text x="201.25" y="31">-</text>
-<text x="213.75" y="31">-</text>
-<text x="226.25" y="31">-</text>
-<text x="238.75" y="31">-</text>
-<text x="251.25" y="31">-</text>
-<text x="263.75" y="31">-</text>
-<text x="276.25" y="31">-</text>
-<text x="288.75" y="31">-</text>
-<text x="301.25" y="31">-</text>
-<text x="313.75" y="31">-</text>
-<text x="326.25" y="31">-</text>
-<text x="338.75" y="31">-</text>
-<text x="351.25" y="31">-</text>
-<text x="363.75" y="31">-</text>
-<text x="376.25" y="31">-</text>
-<text x="388.75" y="31">-</text>
-<text x="401.25" y="31">-</text>
-<text x="413.75" y="31">-</text>
-<text x="426.25" y="31">-</text>
-<text x="438.75" y="31">-</text>
-<text x="451.25" y="31">-</text>
-<text x="463.75" y="31">-</text>
-<text x="476.25" y="31">-</text>
-<text x="488.75" y="31">-</text>
-<text x="501.25" y="31">-</text>
-<text x="513.75" y="31">-</text>
-<text x="526.25" y="31">-</text>
-<text x="538.75" y="31">-</text>
-<text x="551.25" y="31">-</text>
-<text x="563.75" y="31">-</text>
-<text x="576.25" y="31">-</text>
-<text x="588.75" y="31">-</text>
-<text x="601.25" y="31">-</text>
-<text x="613.75" y="31">-</text>
-<text x="626.25" y="31">-</text>
-<text x="638.75" y="31">-</text>
-<text x="651.25" y="31">-</text>
-<text x="663.75" y="31">+</text>
 </g>
 <g fill="#116329" aria-hidden="true">
-<text x="26.25" y="57">|</text>
 <text x="51.25" y="57" class="math">𝙼</text>
 <text x="63.75" y="57" class="math">𝙾</text>
 <text x="76.25" y="57" class="math">𝚂</text>
@@ -78,10 +25,8 @@
 <text x="251.25" y="57" class="math">𝙶</text>
 <text x="263.75" y="57" class="math">𝙴</text>
 <text x="276.25" y="57" class="math">𝚂</text>
-<text x="663.75" y="57">|</text>
 </g>
 <g fill="#6e7781" aria-hidden="true">
-<text x="26.25" y="83">|</text>
 <text x="51.25" y="83" class="math">𝙿</text>
 <text x="63.75" y="83" class="math">𝚄</text>
 <text x="76.25" y="83" class="math">𝙱</text>
@@ -104,16 +49,12 @@
 <text x="326.25" y="83" class="math">𝙲</text>
 <text x="338.75" y="83" class="math">𝚃</text>
 <text x="351.25" y="83" class="math">𝚂</text>
-<text x="663.75" y="83">|</text>
 </g>
 <g fill="#6e7781" aria-hidden="true">
-<text x="26.25" y="109">|</text>
-<text x="663.75" y="109">|</text>
 </g>
 <g fill="#24292f" aria-hidden="true">
 <rect x="220.00" y="123" width="312.50" height="12" fill="url(#unfilled-light)"/>
 <rect x="220.00" y="123" width="250.00" height="12" fill="#24292f"/>
-<text x="26.25" y="135">|</text>
 <text x="51.25" y="135" class="math">𝙿</text>
 <text x="63.75" y="135" class="math">𝚢</text>
 <text x="76.25" y="135" class="math">𝚝</text>
@@ -128,12 +69,10 @@
 <text x="613.75" y="135" class="math">𝟹</text>
 <text x="626.25" y="135" class="math">𝟷</text>
 <text x="638.75" y="135">%</text>
-<text x="663.75" y="135">|</text>
 </g>
 <g fill="#24292f" aria-hidden="true">
 <rect x="220.00" y="149" width="312.50" height="12" fill="url(#unfilled-light)"/>
 <rect x="220.00" y="149" width="50.00" height="12" fill="#24292f"/>
-<text x="26.25" y="161">|</text>
 <text x="63.75" y="161" class="math">𝙷</text>
 <text x="76.25" y="161" class="math">𝚃</text>
 <text x="88.75" y="161" class="math">𝙼</text>
@@ -146,12 +85,10 @@
 <text x="613.75" y="161" class="math">𝟼</text>
 <text x="626.25" y="161" class="math">𝟶</text>
 <text x="638.75" y="161">%</text>
-<text x="663.75" y="161">|</text>
 </g>
 <g fill="#24292f" aria-hidden="true">
 <rect x="220.00" y="175" width="312.50" height="12" fill="url(#unfilled-light)"/>
 <rect x="220.00" y="175" width="12.50" height="12" fill="#24292f"/>
-<text x="26.25" y="187">|</text>
 <text x="63.75" y="187" class="math">𝙹</text>
 <text x="76.25" y="187" class="math">𝚊</text>
 <text x="88.75" y="187" class="math">𝚟</text>
@@ -169,12 +106,10 @@
 <text x="613.75" y="187" class="math">𝟸</text>
 <text x="626.25" y="187" class="math">𝟻</text>
 <text x="638.75" y="187">%</text>
-<text x="663.75" y="187">|</text>
 </g>
 <g fill="#24292f" aria-hidden="true">
 <rect x="220.00" y="201" width="312.50" height="12" fill="url(#unfilled-light)"/>
 <rect x="220.00" y="201" width="12.50" height="12" fill="#24292f"/>
-<text x="26.25" y="213">|</text>
 <text x="63.75" y="213" class="math">𝚂</text>
 <text x="76.25" y="213" class="math">𝚑</text>
 <text x="88.75" y="213" class="math">𝚎</text>
@@ -187,12 +122,10 @@
 <text x="613.75" y="213" class="math">𝟾</text>
 <text x="626.25" y="213" class="math">𝟹</text>
 <text x="638.75" y="213">%</text>
-<text x="663.75" y="213">|</text>
 </g>
 <g fill="#24292f" aria-hidden="true">
 <rect x="220.00" y="227" width="312.50" height="12" fill="url(#unfilled-light)"/>
 <rect x="220.00" y="227" width="12.50" height="12" fill="#24292f"/>
-<text x="26.25" y="239">|</text>
 <text x="63.75" y="239" class="math">𝙿</text>
 <text x="76.25" y="239" class="math">𝚛</text>
 <text x="88.75" y="239" class="math">𝚘</text>
@@ -208,65 +141,10 @@
 <text x="613.75" y="239" class="math">𝟶</text>
 <text x="626.25" y="239" class="math">𝟷</text>
 <text x="638.75" y="239">%</text>
-<text x="663.75" y="239">|</text>
 </g>
 <g fill="#6e7781" aria-hidden="true">
-<text x="26.25" y="265">|</text>
-<text x="663.75" y="265">|</text>
 </g>
 <g fill="#6e7781" aria-hidden="true">
-<text x="26.25" y="291">+</text>
-<text x="38.75" y="291">-</text>
-<text x="51.25" y="291">-</text>
-<text x="63.75" y="291">-</text>
-<text x="76.25" y="291">-</text>
-<text x="88.75" y="291">-</text>
-<text x="101.25" y="291">-</text>
-<text x="113.75" y="291">-</text>
-<text x="126.25" y="291">-</text>
-<text x="138.75" y="291">-</text>
-<text x="151.25" y="291">-</text>
-<text x="163.75" y="291">-</text>
-<text x="176.25" y="291">-</text>
-<text x="188.75" y="291">-</text>
-<text x="201.25" y="291">-</text>
-<text x="213.75" y="291">-</text>
-<text x="226.25" y="291">-</text>
-<text x="238.75" y="291">-</text>
-<text x="251.25" y="291">-</text>
-<text x="263.75" y="291">-</text>
-<text x="276.25" y="291">-</text>
-<text x="288.75" y="291">-</text>
-<text x="301.25" y="291">-</text>
-<text x="313.75" y="291">-</text>
-<text x="326.25" y="291">-</text>
-<text x="338.75" y="291">-</text>
-<text x="351.25" y="291">-</text>
-<text x="363.75" y="291">-</text>
-<text x="376.25" y="291">-</text>
-<text x="388.75" y="291">-</text>
-<text x="401.25" y="291">-</text>
-<text x="413.75" y="291">-</text>
-<text x="426.25" y="291">-</text>
-<text x="438.75" y="291">-</text>
-<text x="451.25" y="291">-</text>
-<text x="463.75" y="291">-</text>
-<text x="476.25" y="291">-</text>
-<text x="488.75" y="291">-</text>
-<text x="501.25" y="291">-</text>
-<text x="513.75" y="291">-</text>
-<text x="526.25" y="291">-</text>
-<text x="538.75" y="291">-</text>
-<text x="551.25" y="291">-</text>
-<text x="563.75" y="291">-</text>
-<text x="576.25" y="291">-</text>
-<text x="588.75" y="291">-</text>
-<text x="601.25" y="291">-</text>
-<text x="613.75" y="291">-</text>
-<text x="626.25" y="291">-</text>
-<text x="638.75" y="291">-</text>
-<text x="651.25" y="291">-</text>
-<text x="663.75" y="291">+</text>
 </g>
 </g>
 </svg>
