@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="690" height="308" viewBox="0 0 690 308" role="img" aria-labelledby="title desc">
 <title id="title">Most Used Languages</title>
-<desc id="desc">Python: 80.31%, HTML: 16.60%, JavaScript: 2.25%, Shell: 0.83%, Procfile: 0.01%</desc>
+<desc id="desc">Python: 79.84%, HTML: 14.23%, JavaScript: 5.21%, Shell: 0.71%, Procfile: 0.01%</desc>
 <rect width="690" height="308" fill="#0d1117"/>
 <defs><pattern id="unfilled-dark" width="2" height="2" patternUnits="userSpaceOnUse"><path d="M0 0h1v1H0z M1 1h1v1H1z" fill="#6e7681" opacity="0.65"/></pattern></defs>
 <style>.math{font-family:"Cambria Math","STIX Two Math","Noto Sans Math","Segoe UI Symbol",monospace}</style>
@@ -63,11 +63,11 @@
 <text x="113.75" y="135" class="math">𝚗</text>
 <text x="213.75" y="135">[</text>
 <text x="538.75" y="135">]</text>
-<text x="576.25" y="135" class="math">𝟾</text>
-<text x="588.75" y="135" class="math">𝟶</text>
+<text x="576.25" y="135" class="math">𝟽</text>
+<text x="588.75" y="135" class="math">𝟿</text>
 <text x="601.25" y="135">.</text>
-<text x="613.75" y="135" class="math">𝟹</text>
-<text x="626.25" y="135" class="math">𝟷</text>
+<text x="613.75" y="135" class="math">𝟾</text>
+<text x="626.25" y="135" class="math">𝟺</text>
 <text x="638.75" y="135">%</text>
 </g>
 <g fill="#c9d1d9" aria-hidden="true">
@@ -80,10 +80,10 @@
 <text x="213.75" y="161">[</text>
 <text x="538.75" y="161">]</text>
 <text x="576.25" y="161" class="math">𝟷</text>
-<text x="588.75" y="161" class="math">𝟼</text>
+<text x="588.75" y="161" class="math">𝟺</text>
 <text x="601.25" y="161">.</text>
-<text x="613.75" y="161" class="math">𝟼</text>
-<text x="626.25" y="161" class="math">𝟶</text>
+<text x="613.75" y="161" class="math">𝟸</text>
+<text x="626.25" y="161" class="math">𝟹</text>
 <text x="638.75" y="161">%</text>
 </g>
 <g fill="#c9d1d9" aria-hidden="true">
@@ -101,10 +101,10 @@
 <text x="163.75" y="187" class="math">𝚝</text>
 <text x="213.75" y="187">[</text>
 <text x="538.75" y="187">]</text>
-<text x="588.75" y="187" class="math">𝟸</text>
+<text x="588.75" y="187" class="math">𝟻</text>
 <text x="601.25" y="187">.</text>
 <text x="613.75" y="187" class="math">𝟸</text>
-<text x="626.25" y="187" class="math">𝟻</text>
+<text x="626.25" y="187" class="math">𝟷</text>
 <text x="638.75" y="187">%</text>
 </g>
 <g fill="#c9d1d9" aria-hidden="true">
@@ -119,8 +119,8 @@
 <text x="538.75" y="213">]</text>
 <text x="588.75" y="213" class="math">𝟶</text>
 <text x="601.25" y="213">.</text>
-<text x="613.75" y="213" class="math">𝟾</text>
-<text x="626.25" y="213" class="math">𝟹</text>
+<text x="613.75" y="213" class="math">𝟽</text>
+<text x="626.25" y="213" class="math">𝟷</text>
 <text x="638.75" y="213">%</text>
 </g>
 <g fill="#c9d1d9" aria-hidden="true">
